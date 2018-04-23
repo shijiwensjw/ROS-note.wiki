@@ -19,3 +19,9 @@
 > Call Stack (most recent call first):
 >   /opt/ros/kinetic/share/genmsg/cmake/genmsg-extras.cmake:307 (include)
 >   communicate_common/sp_msgs/CMakeLists.txt:46 (generate_messages)
+**感觉可能意思是重复生成编译，目标已经存在**
+
+## 解决
+不在package.xml文件中添加任何上诉关于actionlib的东西，编译通过。
+
+_**注**_：王鹏工程中生成actionlib的包的package.xml也没有写依赖actionlib的任何东西
