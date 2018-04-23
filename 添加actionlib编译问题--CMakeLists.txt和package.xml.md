@@ -12,7 +12,7 @@
 但会报错：
 > CMake Error at /home/steven/Project/serverpad_vision/build/communicate_common/sp_msgs/cmake/sp_msgs-genmsg.cmake:68 (add_custom_target):
 >   add_custom_target cannot create target "sp_msgs_generate_messages_cpp"
->   because another target with the same name already exists.  The existing
+>   because **another target with the same name already exists**.  The existing
 >   target is a custom target created in source directory
 >   "/home/steven/Project/serverpad_vision/src/sp_track".  See documentation
 >   for policy CMP0002 for more details.
